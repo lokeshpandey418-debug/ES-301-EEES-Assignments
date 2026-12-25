@@ -1,7 +1,7 @@
 # Assignment 4: Environmental Pollution Monitoring and Analysis
 
 **Module 4 — Environmental Pollution** | **ES-301 / CSE-B / July–Dec 2026**  
-**Student:** Lokesh | **Faculty:** Dr Namita Saxena | **Date:** 18.12.2026 | **Code:** [`pollution_analyzer.py`](pollution_analyzer.py)
+**Student:** Lokesh Pandey (`0902CS251082`) | **Faculty:** Dr Namita Saxena | **Date:** 18.12.2026 | **Code:** [`pollution_analyzer.py`](pollution_analyzer.py)
 
 ## Objective
 Monitor air quality (AQI), water quality (pH, turbidity, dissolved oxygen), and noise levels (dB) against permissible limits, determine the most polluted parameter, visualize levels, and recommend control measures.
@@ -44,7 +44,7 @@ python pollution_analyzer.py --sample
 
 ```text
 ==================================================================================
-  INDUSTRIAL BELT POLLUTION MONITORING REPORT  (Student: Lokesh)
+  INDUSTRIAL BELT POLLUTION MONITORING REPORT  (Lokesh Pandey | 0902CS251082)
 ==================================================================================
   AQI Classification : 235.0 -> Poor
   Water pH Check     : 8.90 -> Alkaline (above 8.5)
