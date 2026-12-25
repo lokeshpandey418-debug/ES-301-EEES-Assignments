@@ -1,7 +1,7 @@
 # Assignment 3: Biodiversity Assessment and Conservation Analysis
 
 **Module 3 — Biodiversity and Its Conservation** | **ES-301 / CSE-B / July–Dec 2026**  
-**Student:** Lokesh | **Faculty:** Dr Namita Saxena | **Date:** 18.12.2026 | **Code:** [`biodiversity_tracker.py`](biodiversity_tracker.py)
+**Student:** Lokesh Pandey (`0902CS251082`) | **Faculty:** Dr Namita Saxena | **Date:** 18.12.2026 | **Code:** [`biodiversity_tracker.py`](biodiversity_tracker.py)
 
 ## Objective
 Record plant (flora) and animal (fauna) species populations, classify species into common, endangered, and endemic categories, compute diversity metrics, and output a conservation action plan.
@@ -39,7 +39,7 @@ python biodiversity_tracker.py --sample
 ```
 ```text
 ============================================================================================
-  VALLEY RESERVE BIODIVERSITY MONITORING REPORT  (Student: Lokesh)
+  VALLEY RESERVE BIODIVERSITY MONITORING REPORT  (Lokesh Pandey | 0902CS251082)
 ============================================================================================
 Common Name             Scientific Name           Group   Status         Count     Share
 --------------------------------------------------------------------------------------------
