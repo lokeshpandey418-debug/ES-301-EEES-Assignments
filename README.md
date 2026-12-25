@@ -1,6 +1,7 @@
-# ES-301 (EEES) — Programming Assignments (Lokesh)
+# ES-301 (EEES) — Programming Assignments (Lokesh Pandey | 0902CS251082)
 
-- **Student:** Lokesh
+- **Student:** Lokesh Pandey
+- **Roll Number:** `0902CS251082`
 - **Course:** ES-301 — Energy & Environmental Engineering (EEES)
 - **Section / Term:** CSE-B | July–Dec 2026
 - **Date Issued:** 18.12.2026 | **Deadline:** 25th Dec 2026
