@@ -1,7 +1,7 @@
 # ==============================================================================
 # ES-301 (EEES) - Programming Assignment 5
 # Title   : Rainwater Harvesting and Water Conservation Calculator
-# Student : Lokesh | Section: CSE-B | Sem: July-Dec 2026
+# Student : Lokesh Pandey | Roll No: 0902CS251082 | Section: CSE-B | Sem: July-Dec 2026
 # Faculty : Dr Namita Saxena | Date: 18.12.2026 | Deadline: 25.12.2026
 # Formula : V = (A * R * C) / 1000
 # Run     : python rainwater_calc.py [--sample]
@@ -56,7 +56,7 @@ def compute(cfg: dict) -> dict:
 
 def show_report(cfg: dict, res: dict):
     print("\n" + "=" * 78)
-    print("  RAINWATER HARVESTING & CONSERVATION REPORT  (Student: Lokesh)")
+    print("  RAINWATER HARVESTING & CONSERVATION REPORT  (Lokesh Pandey | 0902CS251082)")
     print("=" * 78)
     print(f"  Rooftop Area (A)             : {cfg['area']:,.2f} m^2")
     print(f"  Annual Rainfall (R)          : {cfg['rainfall']:,.2f} mm")
@@ -93,7 +93,7 @@ def export_chart(res: dict, out_path: Path):
 
     deficit = max(0.0, res["deficit_m3"])
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
-    fig.suptitle("Apartment Rainwater Harvesting Analysis (Lokesh)", fontweight="bold")
+    fig.suptitle("Apartment Rainwater Harvesting Analysis (Lokesh Pandey - 0902CS251082)", fontweight="bold")
 
     ax1.bar(["Harvested", "Annual Demand", "Deficit"], [res["harvest_m3"], res["annual_demand_m3"], deficit], color=["#0284c7", "#334155", "#ea580c"])
     ax1.set_ylabel("Volume (m^3/year)")
@@ -112,7 +112,7 @@ def export_chart(res: dict, out_path: Path):
 
 
 def main():
-    print("ES-301 Assignment 5 | Rainwater Harvesting Calculator | Lokesh (CSE-B)")
+    print("ES-301 Assignment 5 | Rainwater Harvesting Calculator | Lokesh Pandey (0902CS251082, CSE-B)")
     if "--sample" in sys.argv:
         cfg = dict(SAMPLE_CASE)
     else:
