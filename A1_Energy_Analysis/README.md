@@ -1,7 +1,7 @@
 # Assignment 1: Renewable Energy Consumption and Efficiency Analysis
 
 **Module 1 — Introduction to Energy Science** | **ES-301 / CSE-B / July–Dec 2026**  
-**Student:** Lokesh | **Faculty:** Dr Namita Saxena | **Date:** 18.12.2026 | **Code:** [`energy_mix_analyzer.py`](energy_mix_analyzer.py)
+**Student:** Lokesh Pandey (`0902CS251082`) | **Faculty:** Dr Namita Saxena | **Date:** 18.12.2026 | **Code:** [`energy_mix_analyzer.py`](energy_mix_analyzer.py)
 
 ## Objective
 Analyse generation data from five energy sources (coal, petroleum, solar, wind, biomass), classify them into renewable and non-renewable groups, estimate conversion efficiencies, identify the largest contributor, and visualize shares.
@@ -43,7 +43,7 @@ python energy_mix_analyzer.py --sample
 
 ```text
 ********************************************************************************
-  ENERGY SOURCE MIX & EFFICIENCY SUMMARY  (Student: Lokesh)
+  ENERGY SOURCE MIX & EFFICIENCY SUMMARY  (Lokesh Pandey | 0902CS251082)
 ********************************************************************************
 Source      Type              Output (kWh)     Share   Eff (%)    Input Est.
 --------------------------------------------------------------------------------
