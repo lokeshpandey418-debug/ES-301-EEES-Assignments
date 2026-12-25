@@ -1,7 +1,7 @@
 # ==============================================================================
 # ES-301 (EEES) - Programming Assignment 4
 # Title   : Environmental Pollution Monitoring and Analysis
-# Student : Lokesh | Section: CSE-B | Sem: July-Dec 2026
+# Student : Lokesh Pandey | Roll No: 0902CS251082 | Section: CSE-B | Sem: July-Dec 2026
 # Faculty : Dr Namita Saxena | Date: 18.12.2026 | Deadline: 25.12.2026
 # Run     : python pollution_analyzer.py [--sample]
 # ==============================================================================
@@ -92,7 +92,7 @@ def evaluate(data: dict):
 def print_report(data: dict):
     rows, worst, ph_state = evaluate(data)
     print("\n" + "=" * 82)
-    print("  INDUSTRIAL BELT POLLUTION MONITORING REPORT  (Student: Lokesh)")
+    print("  INDUSTRIAL BELT POLLUTION MONITORING REPORT  (Lokesh Pandey | 0902CS251082)")
     print("=" * 82)
     print(f"  AQI Classification : {data['aqi']:.1f} -> {aqi_grade(data['aqi'])}")
     print(f"  Water pH Check     : {data['ph']:.2f} -> {ph_state}")
@@ -138,7 +138,7 @@ def export_chart(data: dict, out_path: Path):
     ax.bar(labels, scores, color=colors, edgecolor="#1e293b", linewidth=0.7)
     ax.axhline(100, color="#0f172a", linestyle="--", linewidth=1.4, label="Safe Limit (100%)")
     ax.set_ylabel("Severity Index (%)")
-    ax.set_title("Normalized Pollution Levels vs. Safe Thresholds (Lokesh)", fontweight="bold")
+    ax.set_title("Normalized Pollution Levels vs. Safe Thresholds (Lokesh Pandey - 0902CS251082)", fontweight="bold")
     ax.grid(axis="y", linestyle=":", alpha=0.5)
     ax.legend()
     plt.tight_layout()
@@ -148,7 +148,7 @@ def export_chart(data: dict, out_path: Path):
 
 
 def main():
-    print("ES-301 Assignment 4 | Pollution Monitoring Analyzer | Lokesh (CSE-B)")
+    print("ES-301 Assignment 4 | Pollution Monitoring Analyzer | Lokesh Pandey (0902CS251082, CSE-B)")
     if "--sample" in sys.argv:
         data = dict(SAMPLE_READING)
     else:
