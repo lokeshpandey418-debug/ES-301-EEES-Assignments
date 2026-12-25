@@ -1,7 +1,7 @@
 # Assignment 2: Ecosystem Analysis — Food Chain and Energy Flow
 
 **Module 2 — Ecosystems** | **ES-301 / CSE-B / July–Dec 2026**  
-**Student:** Lokesh | **Faculty:** Dr Namita Saxena | **Date:** 18.12.2026 | **Code:** [`trophic_flow_sim.py`](trophic_flow_sim.py)
+**Student:** Lokesh Pandey (`0902CS251082`) | **Faculty:** Dr Namita Saxena | **Date:** 18.12.2026 | **Code:** [`trophic_flow_sim.py`](trophic_flow_sim.py)
 
 ## Objective
 Simulate energy flow across Producers (T1), Primary (T2), Secondary (T3), and Tertiary Consumers (T4) using the 10% energy transfer law and compare two distinct ecosystems.
