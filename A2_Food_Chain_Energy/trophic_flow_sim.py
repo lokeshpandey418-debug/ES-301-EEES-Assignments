@@ -1,7 +1,7 @@
 # ==============================================================================
 # ES-301 (EEES) - Programming Assignment 2
 # Title   : Ecosystem Analysis - Food Chain and Energy Flow
-# Student : Lokesh | Section: CSE-B | Sem: July-Dec 2026
+# Student : Lokesh Pandey | Roll No: 0902CS251082 | Section: CSE-B | Sem: July-Dec 2026
 # Faculty : Dr Namita Saxena | Date: 18.12.2026 | Deadline: 25.12.2026
 # Run     : python trophic_flow_sim.py [--sample]
 # ==============================================================================
@@ -103,7 +103,7 @@ def export_chart(eco_a: EcosystemChain, eco_b: EcosystemChain, target: Path):
     w = 0.35
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 5))
-    fig.suptitle(f"Energy Flow (10% Rule): {eco_a.title} vs. {eco_b.title} (Lokesh)", fontweight="bold")
+    fig.suptitle(f"Energy Flow (10% Rule): {eco_a.title} vs. {eco_b.title} (Lokesh Pandey - 0902CS251082)", fontweight="bold")
 
     for ax, log_mode, subtitle in [(ax1, False, "Linear Scale"), (ax2, True, "Log10 Scale")]:
         ax.bar([i - w / 2 for i in xs], vals_a, w, label=eco_a.title, color="#4338ca")
@@ -124,7 +124,7 @@ def export_chart(eco_a: EcosystemChain, eco_b: EcosystemChain, target: Path):
 
 
 def main():
-    print("ES-301 Assignment 2 | Ecosystem Energy Flow | Lokesh (CSE-B)")
+    print("ES-301 Assignment 2 | Ecosystem Energy Flow | Lokesh Pandey (0902CS251082, CSE-B)")
     if "--sample" in sys.argv:
         a = EcosystemChain("Pond Ecosystem", 32000.0)
         b = EcosystemChain("Grassland Ecosystem", 6400.0)
