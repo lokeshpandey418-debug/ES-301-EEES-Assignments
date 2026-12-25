@@ -1,7 +1,7 @@
 # ==============================================================================
 # ES-301 (EEES) - Programming Assignment 1
 # Title   : Renewable Energy Consumption and Efficiency Analysis
-# Student : Lokesh | Section: CSE-B | Sem: July-Dec 2026
+# Student : Lokesh Pandey | Roll No: 0902CS251082 | Section: CSE-B | Sem: July-Dec 2026
 # Faculty : Dr Namita Saxena | Date: 18.12.2026 | Deadline: 25.12.2026
 # Run     : python energy_mix_analyzer.py [--sample]
 # ==============================================================================
@@ -89,7 +89,7 @@ class EnergyMixAnalyzer:
 
     def display_report(self, m):
         print("\n" + "*" * 80)
-        print("  ENERGY SOURCE MIX & EFFICIENCY SUMMARY  (Student: Lokesh)")
+        print("  ENERGY SOURCE MIX & EFFICIENCY SUMMARY  (Lokesh Pandey | 0902CS251082)")
         print("*" * 80)
         print(f"{'Source':<12}{'Type':<16}{'Output (kWh)':>14}{'Share':>10}{'Eff (%)':>10}{'Input Est.':>14}")
         print("-" * 80)
@@ -125,7 +125,7 @@ class EnergyMixAnalyzer:
         palette = ["#0f766e" if s.is_renewable else "#b45309" for s in self.sources]
 
         fig, axes = plt.subplots(1, 2, figsize=(12, 5))
-        fig.suptitle("Smart Township Energy Mix Comparison (Lokesh)", fontweight="bold")
+        fig.suptitle("Smart Township Energy Mix Comparison (Lokesh Pandey - 0902CS251082)", fontweight="bold")
 
         bars = axes[0].bar(names, values, color=palette, edgecolor="#1e293b", linewidth=0.7)
         axes[0].set_ylabel("Energy (kWh)")
@@ -146,7 +146,7 @@ class EnergyMixAnalyzer:
 
 def main():
     analyzer = EnergyMixAnalyzer()
-    print("ES-301 Assignment 1 | Renewable Energy Analysis | Lokesh (CSE-B)")
+    print("ES-301 Assignment 1 | Renewable Energy Analysis | Lokesh Pandey (0902CS251082, CSE-B)")
     if "--sample" in sys.argv:
         analyzer.load_sample()
     else:
