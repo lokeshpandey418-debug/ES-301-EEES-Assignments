@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" font-family="Segoe UI, Arial, sans-serif">
 <rect width="900" height="410" fill="#f8fafc" rx="10" stroke="#e2e8f0"/>
-<text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold" fill="#0f172a">Apartment Rainwater Harvesting Analysis (Lokesh)</text>
+<text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold" fill="#0f172a">Apartment Rainwater Harvesting Analysis (Lokesh Pandey | 0902CS251082)</text>
 <text x="280" y="64" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">Annual Water Budget (m&#179;/year)</text>
 <text x="695" y="64" text-anchor="middle" font-size="13" font-weight="bold" fill="#334155">Demand Coverage Share</text>
 <line x1="75" y1="330.0" x2="495" y2="330.0" stroke="#cbd5e1" stroke-dasharray="3,4"/>
