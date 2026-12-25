@@ -1,7 +1,7 @@
 # ==============================================================================
 # ES-301 (EEES) - Programming Assignment 3
 # Title   : Biodiversity Assessment and Conservation Analysis
-# Student : Lokesh | Section: CSE-B | Sem: July-Dec 2026
+# Student : Lokesh Pandey | Roll No: 0902CS251082 | Section: CSE-B | Sem: July-Dec 2026
 # Faculty : Dr Namita Saxena | Date: 18.12.2026 | Deadline: 25.12.2026
 # Run     : python biodiversity_tracker.py [--sample]
 # ==============================================================================
@@ -91,7 +91,7 @@ def analyze(dataset):
 def print_report(dataset):
     total_sp, total_pop, low, high, summary, shannon = analyze(dataset)
     print("\n" + "=" * 92)
-    print("  VALLEY RESERVE BIODIVERSITY MONITORING REPORT  (Student: Lokesh)")
+    print("  VALLEY RESERVE BIODIVERSITY MONITORING REPORT  (Lokesh Pandey | 0902CS251082)")
     print("=" * 92)
     print(f"{'Common Name':<24}{'Scientific Name':<26}{'Group':<8}{'Status':<12}{'Count':>8}{'Share':>10}")
     print("-" * 92)
@@ -137,7 +137,7 @@ def export_chart(dataset, out_path: Path):
     colors = [cmap[r.status] for r in ordered]
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 5.8))
-    fig.suptitle("Valley Reserve Biodiversity Assessment (Lokesh)", fontweight="bold")
+    fig.suptitle("Valley Reserve Biodiversity Assessment (Lokesh Pandey - 0902CS251082)", fontweight="bold")
     ax1.barh(names, counts, color=colors)
     ax1.set_xlabel("Individuals")
     ax1.set_title("Species Population Counts")
@@ -155,7 +155,7 @@ def export_chart(dataset, out_path: Path):
 
 
 def main():
-    print("ES-301 Assignment 3 | Biodiversity Monitor | Lokesh (CSE-B)")
+    print("ES-301 Assignment 3 | Biodiversity Monitor | Lokesh Pandey (0902CS251082, CSE-B)")
     records = list(DEFAULT_RECORDS)
     if "--sample" not in sys.argv:
         add_records(records)
