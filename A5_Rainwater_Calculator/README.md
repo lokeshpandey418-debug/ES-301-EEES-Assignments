@@ -1,7 +1,7 @@
 # Assignment 5: Rainwater Harvesting and Water Conservation Calculator
 
 **Module 5 — Social Issues and the Environment** | **ES-301 / CSE-B / July–Dec 2026**  
-**Student:** Lokesh | **Faculty:** Dr Namita Saxena | **Date:** 18.12.2026 | **Code:** [`rainwater_calc.py`](rainwater_calc.py)
+**Student:** Lokesh Pandey (`0902CS251082`) | **Faculty:** Dr Namita Saxena | **Date:** 18.12.2026 | **Code:** [`rainwater_calc.py`](rainwater_calc.py)
 
 ## Objective
 Estimate rooftop rainwater harvesting potential for a residential building using $V = \frac{A \times R \times C}{1000}$, compare it against annual water demand, and suggest practical conservation strategies.
@@ -39,7 +39,7 @@ python rainwater_calc.py --sample
 ```
 ```text
 ==============================================================================
-  RAINWATER HARVESTING & CONSERVATION REPORT  (Student: Lokesh)
+  RAINWATER HARVESTING & CONSERVATION REPORT  (Lokesh Pandey | 0902CS251082)
 ==============================================================================
   Rooftop Area (A)             : 850.00 m^2
   Annual Rainfall (R)          : 1,150.00 mm
